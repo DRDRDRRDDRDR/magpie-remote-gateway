@@ -1,0 +1,12 @@
+{
+  "name": "magpie-remote-gateway",
+  "private": true,
+  "type": "module",
+  "description": "Expose a local Magpie gateway to other machines over an OpenTunnel route",
+  "scripts": {
+    "start": "bun tunnel-magpie.mjs"
+  },
+  "dependencies": {
+    "@opentunnel/client": "^0.7.0"
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+tunnel.log
+status.json
+start-hidden.vbs
+*.local.*
+.env
